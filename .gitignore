@@ -43,3 +43,5 @@ htmlcov/
 
 *.log
 logs/
+
+formatted.json
